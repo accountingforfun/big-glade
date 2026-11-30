@@ -1,0 +1,6 @@
+__pycache__/
+build/
+dist/
+tools/orig.exe
+tools/syms.txt
+tools/*.pkl
